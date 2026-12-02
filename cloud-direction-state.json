@@ -5208,12 +5208,12 @@
       "version": "session_break_retest_1m_v1",
       "mode": "SHADOW_ONLY",
       "status": "DIRECTION_ONLY",
-      "checked_ist": "2026-11-30T14:27:51.587345+05:30",
-      "direction": "DOWN",
+      "checked_ist": "2026-12-02T13:46:40.517628+05:30",
+      "direction": "UP",
       "source": "Twelve Data XAU/USD reference candles",
       "execution_verified": false,
-      "closed_5m_ist": "2026-11-30T14:25:00+05:30",
-      "closed_15m_ist": "2026-11-30T14:15:00+05:30"
+      "closed_5m_ist": "2026-12-02T13:45:00+05:30",
+      "closed_15m_ist": "2026-12-02T13:45:00+05:30"
     },
     "summary": {
       "5": {
