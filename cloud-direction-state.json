@@ -4272,7 +4272,18 @@
           "slope_to_range": 0.3736985615237652,
           "mean_true_range14": 3.9283164285714065
         },
-        "alert_window": "IST_0900_1500_v1"
+        "alert_window": "IST_0900_1500_v1",
+        "shadow_15m": {
+          "version": "completed15m_ema20_agreement_v1",
+          "mode": "SHADOW_ONLY",
+          "status": "WOULD_SUPPRESS",
+          "decision_utc": "2026-12-08T07:52:59.066619+00:00",
+          "trend15": "FLAT",
+          "closed_through_utc": "2026-12-08T07:45:00+00:00",
+          "sample_size": 79,
+          "reviewed_utc": "2026-12-08T07:53:01.733392+00:00",
+          "collection": "after confirmed delivery; only candles closed by decision time"
+        }
       }
     ],
     "schema": 1,
@@ -4428,8 +4439,8 @@
         },
         "measured_retained_pct": 54.34782608695652,
         "observed_difference_percentage_points": -0.8695652173913047,
-        "classified_alerts": 56,
-        "pending": 0,
+        "classified_alerts": 57,
+        "pending": 1,
         "unavailable": 10,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
@@ -4459,8 +4470,8 @@
         },
         "measured_retained_pct": 54.34782608695652,
         "observed_difference_percentage_points": 3.1304347826086953,
-        "classified_alerts": 56,
-        "pending": 0,
+        "classified_alerts": 57,
+        "pending": 1,
         "unavailable": 10,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
@@ -4490,8 +4501,8 @@
         },
         "measured_retained_pct": 54.34782608695652,
         "observed_difference_percentage_points": 11.130434782608695,
-        "classified_alerts": 56,
-        "pending": 0,
+        "classified_alerts": 57,
+        "pending": 1,
         "unavailable": 10,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       }
