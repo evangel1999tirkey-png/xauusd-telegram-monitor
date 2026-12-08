@@ -5321,13 +5321,13 @@
     "latest": {
       "version": "session_break_retest_1m_v1",
       "mode": "SHADOW_ONLY",
-      "status": "DIRECTION_ONLY",
-      "checked_ist": "2026-12-07T14:31:41.088686+05:30",
-      "direction": "UP",
+      "status": "DIRECTION_NOT_ALIGNED",
+      "checked_ist": "2026-12-08T13:23:03.959629+05:30",
+      "direction": null,
       "source": "Twelve Data XAU/USD reference candles",
       "execution_verified": false,
-      "closed_5m_ist": "2026-12-07T14:30:00+05:30",
-      "closed_15m_ist": "2026-12-07T14:30:00+05:30"
+      "closed_5m_ist": "2026-12-08T13:20:00+05:30",
+      "closed_15m_ist": "2026-12-08T13:15:00+05:30"
     },
     "summary": {
       "5": {
