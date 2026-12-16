@@ -1,9 +1,9 @@
 {
-  "utc_date": "2026-12-10",
+  "utc_date": "2026-12-16",
   "last_notified": "DOWN",
-  "notified_ist": "2026-12-10T13:03:09.713807+05:30",
+  "notified_ist": "2026-12-16T11:44:24.910346+05:30",
   "source": "Twelve Data XAU/USD 5m",
-  "delivered_ist": "2026-12-10T13:03:10.951631+05:30",
+  "delivered_ist": "2026-12-16T11:44:26.157415+05:30",
   "performance": {
     "alerts": [
       {
@@ -4370,6 +4370,23 @@
           "reviewed_utc": "2026-12-10T07:33:13.102950+00:00",
           "collection": "after confirmed delivery; only candles closed by decision time"
         }
+      },
+      {
+        "direction": "DOWN",
+        "delivered_utc": "2026-12-16T06:14:26.157415+00:00",
+        "reference_close_utc": "2026-12-16T06:10:00+00:00",
+        "reference_price": 3683.38901,
+        "reference_age_seconds": 266.157415,
+        "outcomes": {},
+        "shadow_filter": {
+          "version": "ema20_slope3_tr14_v1",
+          "mode": "SHADOW_ONLY",
+          "threshold": 0.1,
+          "status": "WOULD_KEEP",
+          "slope_to_range": 0.2701953209501392,
+          "mean_true_range14": 3.676395714285718
+        },
+        "alert_window": "IST_0900_1500_v1"
       }
     ],
     "schema": 1,
@@ -4380,7 +4397,7 @@
         "adverse": 35,
         "flat": 0,
         "unavailable": 13,
-        "pending": 0,
+        "pending": 1,
         "favourable_pct": 56.79
       },
       "10": {
@@ -4389,7 +4406,7 @@
         "adverse": 35,
         "flat": 0,
         "unavailable": 13,
-        "pending": 0,
+        "pending": 1,
         "favourable_pct": 56.79
       },
       "15": {
@@ -4398,7 +4415,7 @@
         "adverse": 35,
         "flat": 0,
         "unavailable": 13,
-        "pending": 0,
+        "pending": 1,
         "favourable_pct": 56.79
       }
     },
@@ -4430,8 +4447,8 @@
         },
         "measured_retained_pct": 82.71604938271605,
         "observed_difference_percentage_points": -0.07370554634236726,
-        "classified_alerts": 94,
-        "pending": 0,
+        "classified_alerts": 95,
+        "pending": 1,
         "unavailable": 13,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
@@ -4461,8 +4478,8 @@
         },
         "measured_retained_pct": 82.71604938271605,
         "observed_difference_percentage_points": 1.4188317670904667,
-        "classified_alerts": 94,
-        "pending": 0,
+        "classified_alerts": 95,
+        "pending": 1,
         "unavailable": 13,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
@@ -4492,8 +4509,8 @@
         },
         "measured_retained_pct": 82.71604938271605,
         "observed_difference_percentage_points": 2.9113690805233077,
-        "classified_alerts": 94,
-        "pending": 0,
+        "classified_alerts": 95,
+        "pending": 1,
         "unavailable": 13,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       }
@@ -4598,8 +4615,8 @@
       "timezone": "Asia/Kolkata",
       "mode": "MEASUREMENT_ONLY",
       "baseline": {
-        "alerts": 57,
-        "session_days": 28,
+        "alerts": 58,
+        "session_days": 29,
         "outcomes": {
           "5": {
             "measured": 44,
@@ -4608,7 +4625,7 @@
             "flat": 0,
             "unavailable": 13,
             "outside_session": 0,
-            "pending": 0,
+            "pending": 1,
             "favourable_pct": 61.36
           },
           "10": {
@@ -4618,7 +4635,7 @@
             "flat": 0,
             "unavailable": 13,
             "outside_session": 0,
-            "pending": 0,
+            "pending": 1,
             "favourable_pct": 61.36
           },
           "15": {
@@ -4628,7 +4645,7 @@
             "flat": 0,
             "unavailable": 13,
             "outside_session": 1,
-            "pending": 0,
+            "pending": 1,
             "favourable_pct": 60.47
           }
         }
@@ -4708,8 +4725,8 @@
           }
         },
         "11:00-12:00": {
-          "alerts": 9,
-          "session_days": 8,
+          "alerts": 10,
+          "session_days": 9,
           "outcomes": {
             "5": {
               "measured": 9,
@@ -4718,7 +4735,7 @@
               "flat": 0,
               "unavailable": 0,
               "outside_session": 0,
-              "pending": 0,
+              "pending": 1,
               "favourable_pct": 55.56
             },
             "10": {
@@ -4728,7 +4745,7 @@
               "flat": 0,
               "unavailable": 0,
               "outside_session": 0,
-              "pending": 0,
+              "pending": 1,
               "favourable_pct": 66.67
             },
             "15": {
@@ -4738,7 +4755,7 @@
               "flat": 0,
               "unavailable": 0,
               "outside_session": 0,
-              "pending": 0,
+              "pending": 1,
               "favourable_pct": 55.56
             }
           }
@@ -4890,8 +4907,8 @@
           }
         },
         "DOWN": {
-          "alerts": 28,
-          "session_days": 21,
+          "alerts": 29,
+          "session_days": 22,
           "outcomes": {
             "5": {
               "measured": 21,
@@ -4900,7 +4917,7 @@
               "flat": 0,
               "unavailable": 7,
               "outside_session": 0,
-              "pending": 0,
+              "pending": 1,
               "favourable_pct": 71.43
             },
             "10": {
@@ -4910,7 +4927,7 @@
               "flat": 0,
               "unavailable": 7,
               "outside_session": 0,
-              "pending": 0,
+              "pending": 1,
               "favourable_pct": 76.19
             },
             "15": {
@@ -4920,15 +4937,15 @@
               "flat": 0,
               "unavailable": 7,
               "outside_session": 0,
-              "pending": 0,
+              "pending": 1,
               "favourable_pct": 71.43
             }
           }
         }
       },
       "candle_close_to_confirmed_delivery_seconds": {
-        "observations": 57,
-        "median": 131.434413,
+        "observations": 58,
+        "median": 136.6461285,
         "maximum": 289.732149
       },
       "shadow_15m_comparison": {
@@ -5053,8 +5070,8 @@
           },
           "measured_retained_pct": 88.63636363636364,
           "observed_difference_percentage_points": 2.7389277389277353,
-          "classified_alerts": 57,
-          "pending": 0,
+          "classified_alerts": 58,
+          "pending": 1,
           "unavailable": 13,
           "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
         },
@@ -5084,8 +5101,8 @@
           },
           "measured_retained_pct": 88.63636363636364,
           "observed_difference_percentage_points": 2.7389277389277353,
-          "classified_alerts": 57,
-          "pending": 0,
+          "classified_alerts": 58,
+          "pending": 1,
           "unavailable": 13,
           "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
         },
@@ -5115,8 +5132,8 @@
           },
           "measured_retained_pct": 88.37209302325581,
           "observed_difference_percentage_points": 2.6927784577723344,
-          "classified_alerts": 57,
-          "pending": 0,
+          "classified_alerts": 58,
+          "pending": 1,
           "unavailable": 13,
           "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
         }
@@ -5126,7 +5143,7 @@
     },
     "window_cohorts": {
       "IST_0900_1500_v1": {
-        "alerts": 57,
+        "alerts": 58,
         "summary": {
           "5": {
             "measured": 44,
@@ -5134,7 +5151,7 @@
             "adverse": 17,
             "flat": 0,
             "unavailable": 13,
-            "pending": 0,
+            "pending": 1,
             "favourable_pct": 61.36
           },
           "10": {
@@ -5143,7 +5160,7 @@
             "adverse": 17,
             "flat": 0,
             "unavailable": 13,
-            "pending": 0,
+            "pending": 1,
             "favourable_pct": 61.36
           },
           "15": {
@@ -5152,7 +5169,7 @@
             "adverse": 17,
             "flat": 0,
             "unavailable": 13,
-            "pending": 0,
+            "pending": 1,
             "favourable_pct": 61.36
           }
         },
@@ -5183,8 +5200,8 @@
             },
             "measured_retained_pct": 88.63636363636364,
             "observed_difference_percentage_points": 2.7389277389277353,
-            "classified_alerts": 57,
-            "pending": 0,
+            "classified_alerts": 58,
+            "pending": 1,
             "unavailable": 13,
             "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
           },
@@ -5214,8 +5231,8 @@
             },
             "measured_retained_pct": 88.63636363636364,
             "observed_difference_percentage_points": 2.7389277389277353,
-            "classified_alerts": 57,
-            "pending": 0,
+            "classified_alerts": 58,
+            "pending": 1,
             "unavailable": 13,
             "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
           },
@@ -5245,8 +5262,8 @@
             },
             "measured_retained_pct": 88.63636363636364,
             "observed_difference_percentage_points": 2.7389277389277353,
-            "classified_alerts": 57,
-            "pending": 0,
+            "classified_alerts": 58,
+            "pending": 1,
             "unavailable": 13,
             "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
           }
@@ -5350,7 +5367,7 @@
     }
   },
   "alert_window": "IST_0900_1500_v1",
-  "session_date_ist": "2026-12-10",
+  "session_date_ist": "2026-12-16",
   "setup_study": {
     "candidates": [
       {
