@@ -4424,7 +4424,18 @@
           "slope_to_range": 0.6069178855012841,
           "mean_true_range14": 2.8190371428571717
         },
-        "alert_window": "IST_0900_1500_v1"
+        "alert_window": "IST_0900_1500_v1",
+        "shadow_15m": {
+          "version": "completed15m_ema20_agreement_v1",
+          "mode": "SHADOW_ONLY",
+          "status": "WOULD_KEEP",
+          "decision_utc": "2026-12-18T03:52:32.464447+00:00",
+          "trend15": "DOWN",
+          "closed_through_utc": "2026-12-18T03:45:00+00:00",
+          "sample_size": 79,
+          "reviewed_utc": "2026-12-18T03:52:35.045459+00:00",
+          "collection": "after confirmed delivery; only candles closed by decision time"
+        }
       }
     ],
     "schema": 1,
@@ -4580,8 +4591,8 @@
         },
         "measured_retained_pct": 54.34782608695652,
         "observed_difference_percentage_points": -0.8695652173913047,
-        "classified_alerts": 60,
-        "pending": 0,
+        "classified_alerts": 61,
+        "pending": 1,
         "unavailable": 14,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
@@ -4611,8 +4622,8 @@
         },
         "measured_retained_pct": 54.34782608695652,
         "observed_difference_percentage_points": 3.1304347826086953,
-        "classified_alerts": 60,
-        "pending": 0,
+        "classified_alerts": 61,
+        "pending": 1,
         "unavailable": 14,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
@@ -4642,8 +4653,8 @@
         },
         "measured_retained_pct": 54.34782608695652,
         "observed_difference_percentage_points": 11.130434782608695,
-        "classified_alerts": 60,
-        "pending": 0,
+        "classified_alerts": 61,
+        "pending": 1,
         "unavailable": 14,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       }
