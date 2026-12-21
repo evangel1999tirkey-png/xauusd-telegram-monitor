@@ -4468,7 +4468,17 @@
         "reference_close_utc": "2026-12-21T07:50:00+00:00",
         "reference_price": 3651.65795,
         "reference_age_seconds": 53.884766,
-        "outcomes": {},
+        "outcomes": {
+          "5": {
+            "status": "UNAVAILABLE"
+          },
+          "10": {
+            "status": "UNAVAILABLE"
+          },
+          "15": {
+            "status": "UNAVAILABLE"
+          }
+        },
         "shadow_filter": {
           "version": "ema20_slope3_tr14_v1",
           "mode": "SHADOW_ONLY",
@@ -4498,8 +4508,8 @@
         "favourable": 47,
         "adverse": 35,
         "flat": 0,
-        "unavailable": 14,
-        "pending": 1,
+        "unavailable": 15,
+        "pending": 0,
         "favourable_pct": 57.32
       },
       "10": {
@@ -4507,8 +4517,8 @@
         "favourable": 47,
         "adverse": 35,
         "flat": 0,
-        "unavailable": 14,
-        "pending": 1,
+        "unavailable": 15,
+        "pending": 0,
         "favourable_pct": 57.32
       },
       "15": {
@@ -4516,8 +4526,8 @@
         "favourable": 47,
         "adverse": 35,
         "flat": 0,
-        "unavailable": 14,
-        "pending": 1,
+        "unavailable": 15,
+        "pending": 0,
         "favourable_pct": 57.32
       }
     },
@@ -4550,8 +4560,8 @@
         "measured_retained_pct": 82.92682926829268,
         "observed_difference_percentage_points": 0.03586800573887672,
         "classified_alerts": 97,
-        "pending": 1,
-        "unavailable": 14,
+        "pending": 0,
+        "unavailable": 15,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
       "10": {
@@ -4581,8 +4591,8 @@
         "measured_retained_pct": 82.92682926829268,
         "observed_difference_percentage_points": 1.5064562410329927,
         "classified_alerts": 97,
-        "pending": 1,
-        "unavailable": 14,
+        "pending": 0,
+        "unavailable": 15,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
       "15": {
@@ -4612,8 +4622,8 @@
         "measured_retained_pct": 82.92682926829268,
         "observed_difference_percentage_points": 2.9770444763271158,
         "classified_alerts": 97,
-        "pending": 1,
-        "unavailable": 14,
+        "pending": 0,
+        "unavailable": 15,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       }
     },
@@ -4645,8 +4655,8 @@
         "measured_retained_pct": 55.319148936170215,
         "observed_difference_percentage_points": -0.1636661211129251,
         "classified_alerts": 62,
-        "pending": 1,
-        "unavailable": 14,
+        "pending": 0,
+        "unavailable": 15,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
       "10": {
@@ -4676,8 +4686,8 @@
         "measured_retained_pct": 55.319148936170215,
         "observed_difference_percentage_points": 3.6824877250409216,
         "classified_alerts": 62,
-        "pending": 1,
-        "unavailable": 14,
+        "pending": 0,
+        "unavailable": 15,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
       "15": {
@@ -4707,8 +4717,8 @@
         "measured_retained_pct": 55.319148936170215,
         "observed_difference_percentage_points": 11.374795417348615,
         "classified_alerts": 62,
-        "pending": 1,
-        "unavailable": 14,
+        "pending": 0,
+        "unavailable": 15,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       }
     },
@@ -4725,9 +4735,9 @@
             "favourable": 28,
             "adverse": 17,
             "flat": 0,
-            "unavailable": 14,
+            "unavailable": 15,
             "outside_session": 0,
-            "pending": 1,
+            "pending": 0,
             "favourable_pct": 62.22
           },
           "10": {
@@ -4735,9 +4745,9 @@
             "favourable": 28,
             "adverse": 17,
             "flat": 0,
-            "unavailable": 14,
+            "unavailable": 15,
             "outside_session": 0,
-            "pending": 1,
+            "pending": 0,
             "favourable_pct": 62.22
           },
           "15": {
@@ -4745,9 +4755,9 @@
             "favourable": 27,
             "adverse": 17,
             "flat": 0,
-            "unavailable": 14,
+            "unavailable": 15,
             "outside_session": 1,
-            "pending": 1,
+            "pending": 0,
             "favourable_pct": 61.36
           }
         }
@@ -4907,9 +4917,9 @@
               "favourable": 4,
               "adverse": 5,
               "flat": 0,
-              "unavailable": 5,
+              "unavailable": 6,
               "outside_session": 0,
-              "pending": 1,
+              "pending": 0,
               "favourable_pct": 44.44
             },
             "10": {
@@ -4917,9 +4927,9 @@
               "favourable": 4,
               "adverse": 5,
               "flat": 0,
-              "unavailable": 5,
+              "unavailable": 6,
               "outside_session": 0,
-              "pending": 1,
+              "pending": 0,
               "favourable_pct": 44.44
             },
             "15": {
@@ -4927,9 +4937,9 @@
               "favourable": 3,
               "adverse": 6,
               "flat": 0,
-              "unavailable": 5,
+              "unavailable": 6,
               "outside_session": 0,
-              "pending": 1,
+              "pending": 0,
               "favourable_pct": 33.33
             }
           }
@@ -5017,9 +5027,9 @@
               "favourable": 16,
               "adverse": 6,
               "flat": 0,
-              "unavailable": 8,
+              "unavailable": 9,
               "outside_session": 0,
-              "pending": 1,
+              "pending": 0,
               "favourable_pct": 72.73
             },
             "10": {
@@ -5027,9 +5037,9 @@
               "favourable": 17,
               "adverse": 5,
               "flat": 0,
-              "unavailable": 8,
+              "unavailable": 9,
               "outside_session": 0,
-              "pending": 1,
+              "pending": 0,
               "favourable_pct": 77.27
             },
             "15": {
@@ -5037,9 +5047,9 @@
               "favourable": 16,
               "adverse": 6,
               "flat": 0,
-              "unavailable": 8,
+              "unavailable": 9,
               "outside_session": 0,
-              "pending": 1,
+              "pending": 0,
               "favourable_pct": 72.73
             }
           }
@@ -5077,9 +5087,9 @@
           },
           "measured_retained_pct": 55.55555555555556,
           "observed_difference_percentage_points": -2.2222222222222214,
-          "classified_alerts": 59,
+          "classified_alerts": 60,
           "pending": 0,
-          "unavailable": 14,
+          "unavailable": 15,
           "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
         },
         "10": {
@@ -5108,9 +5118,9 @@
           },
           "measured_retained_pct": 55.55555555555556,
           "observed_difference_percentage_points": 1.7777777777777786,
-          "classified_alerts": 59,
+          "classified_alerts": 60,
           "pending": 0,
-          "unavailable": 14,
+          "unavailable": 15,
           "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
         },
         "15": {
@@ -5139,9 +5149,9 @@
           },
           "measured_retained_pct": 54.54545454545455,
           "observed_difference_percentage_points": 9.469696969696962,
-          "classified_alerts": 59,
+          "classified_alerts": 60,
           "pending": 0,
-          "unavailable": 14,
+          "unavailable": 15,
           "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
         }
       },
@@ -5173,8 +5183,8 @@
           "measured_retained_pct": 88.88888888888889,
           "observed_difference_percentage_points": 2.7777777777777786,
           "classified_alerts": 60,
-          "pending": 1,
-          "unavailable": 14,
+          "pending": 0,
+          "unavailable": 15,
           "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
         },
         "10": {
@@ -5204,8 +5214,8 @@
           "measured_retained_pct": 88.88888888888889,
           "observed_difference_percentage_points": 2.7777777777777786,
           "classified_alerts": 60,
-          "pending": 1,
-          "unavailable": 14,
+          "pending": 0,
+          "unavailable": 15,
           "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
         },
         "15": {
@@ -5235,8 +5245,8 @@
           "measured_retained_pct": 88.63636363636364,
           "observed_difference_percentage_points": 2.7389277389277353,
           "classified_alerts": 60,
-          "pending": 1,
-          "unavailable": 14,
+          "pending": 0,
+          "unavailable": 15,
           "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
         }
       },
@@ -5252,8 +5262,8 @@
             "favourable": 28,
             "adverse": 17,
             "flat": 0,
-            "unavailable": 14,
-            "pending": 1,
+            "unavailable": 15,
+            "pending": 0,
             "favourable_pct": 62.22
           },
           "10": {
@@ -5261,8 +5271,8 @@
             "favourable": 28,
             "adverse": 17,
             "flat": 0,
-            "unavailable": 14,
-            "pending": 1,
+            "unavailable": 15,
+            "pending": 0,
             "favourable_pct": 62.22
           },
           "15": {
@@ -5270,8 +5280,8 @@
             "favourable": 28,
             "adverse": 17,
             "flat": 0,
-            "unavailable": 14,
-            "pending": 1,
+            "unavailable": 15,
+            "pending": 0,
             "favourable_pct": 62.22
           }
         },
@@ -5303,8 +5313,8 @@
             "measured_retained_pct": 88.88888888888889,
             "observed_difference_percentage_points": 2.7777777777777786,
             "classified_alerts": 60,
-            "pending": 1,
-            "unavailable": 14,
+            "pending": 0,
+            "unavailable": 15,
             "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
           },
           "10": {
@@ -5334,8 +5344,8 @@
             "measured_retained_pct": 88.88888888888889,
             "observed_difference_percentage_points": 2.7777777777777786,
             "classified_alerts": 60,
-            "pending": 1,
-            "unavailable": 14,
+            "pending": 0,
+            "unavailable": 15,
             "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
           },
           "15": {
@@ -5365,8 +5375,8 @@
             "measured_retained_pct": 88.88888888888889,
             "observed_difference_percentage_points": 2.7777777777777786,
             "classified_alerts": 60,
-            "pending": 1,
-            "unavailable": 14,
+            "pending": 0,
+            "unavailable": 15,
             "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
           }
         },
@@ -5397,9 +5407,9 @@
             },
             "measured_retained_pct": 55.55555555555556,
             "observed_difference_percentage_points": -2.2222222222222214,
-            "classified_alerts": 59,
+            "classified_alerts": 60,
             "pending": 0,
-            "unavailable": 14,
+            "unavailable": 15,
             "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
           },
           "10": {
@@ -5428,9 +5438,9 @@
             },
             "measured_retained_pct": 55.55555555555556,
             "observed_difference_percentage_points": 1.7777777777777786,
-            "classified_alerts": 59,
+            "classified_alerts": 60,
             "pending": 0,
-            "unavailable": 14,
+            "unavailable": 15,
             "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
           },
           "15": {
@@ -5459,9 +5469,9 @@
             },
             "measured_retained_pct": 55.55555555555556,
             "observed_difference_percentage_points": 9.777777777777779,
-            "classified_alerts": 59,
+            "classified_alerts": 60,
             "pending": 0,
-            "unavailable": 14,
+            "unavailable": 15,
             "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
           }
         }
