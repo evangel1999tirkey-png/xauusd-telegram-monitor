@@ -4553,7 +4553,18 @@
           "slope_to_range": 0.3800690610404208,
           "mean_true_range14": 2.8989185714285344
         },
-        "alert_window": "IST_0900_1500_v1"
+        "alert_window": "IST_0900_1500_v1",
+        "shadow_15m": {
+          "version": "completed15m_ema20_agreement_v1",
+          "mode": "SHADOW_ONLY",
+          "status": "WOULD_KEEP",
+          "decision_utc": "2026-12-24T09:10:29.719540+00:00",
+          "trend15": "UP",
+          "closed_through_utc": "2026-12-24T09:00:00+00:00",
+          "sample_size": 79,
+          "reviewed_utc": "2026-12-24T09:10:32.657569+00:00",
+          "collection": "after confirmed delivery; only candles closed by decision time"
+        }
       }
     ],
     "schema": 1,
@@ -4709,8 +4720,8 @@
         },
         "measured_retained_pct": 55.319148936170215,
         "observed_difference_percentage_points": -0.1636661211129251,
-        "classified_alerts": 63,
-        "pending": 0,
+        "classified_alerts": 64,
+        "pending": 1,
         "unavailable": 16,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
@@ -4740,8 +4751,8 @@
         },
         "measured_retained_pct": 55.319148936170215,
         "observed_difference_percentage_points": 3.6824877250409216,
-        "classified_alerts": 63,
-        "pending": 0,
+        "classified_alerts": 64,
+        "pending": 1,
         "unavailable": 16,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       },
@@ -4771,8 +4782,8 @@
         },
         "measured_retained_pct": 55.319148936170215,
         "observed_difference_percentage_points": 11.374795417348615,
-        "classified_alerts": 63,
-        "pending": 0,
+        "classified_alerts": 64,
+        "pending": 1,
         "unavailable": 16,
         "interpretation": "Descriptive fixed-filter comparison only; not proven improvement or an independently executed filtered strategy."
       }
